@@ -2,6 +2,7 @@
   "name": "charmverse.io",
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "npm@10.9.2",
   "browserslist": [
     "defaults"
   ],
@@ -279,7 +280,7 @@
     "undici": "^7.3.0",
     "unique-names-generator": "^4.7.1",
     "uuid": "^11.0.5",
-    "viem": "^2.22.17",
+    "viem": "^2.35.0",
     "wagmi": "^2.14.9",
     "yup": "1.6",
     "zksync-web3": "^0.17.1"
@@ -386,7 +387,7 @@
     "next": "^15.3.2",
     "typescript": "^5.4.2",
     "esbuild": "^0.19.5",
-    "viem": "^2.22.17"
+    "viem": "^2.35.0"
   },
   "msw": {
     "workerDirectory": "apps/webapp/public"
